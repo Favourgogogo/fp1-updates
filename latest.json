@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0.9",
-  "build": "1009",
-  "notes": "Football Players Ⅰ 1.0.0.9：登录页检测到新版本后自动弹出更新框，不再需要点右上角角标；蓝色足球 logo 图标保持。",
-  "url": "https://github.com/Favourgogogo/fp1-updates/releases/download/v1.0.0.9/FootballPlayers-1.0.0.9.apk",
-  "size": 25945692,
-  "sha256": "3db641aeeb03c8ffb23c9b2616b43c431c9851eb440b7e9e53daa779732dad5b"
+  "version": "1.0.0.10",
+  "build": "1010",
+  "notes": "Football Players Ⅰ 1.0.0.10：强制更新（不再有稍后再说），安装包在游戏内下载并直接调起安装器，不跳浏览器；图标改用原始 logo，不裁字、无黑边；资源包只需导入一次。",
+  "url": "https://github.com/Favourgogogo/fp1-updates/releases/download/v1.0.0.10/FootballPlayers-1.0.0.10.apk",
+  "size": 25787340,
+  "sha256": "c0ec02b45fc3c77415cd51f8fec64fb7cba00cd786f82a2e4bf66f69e6b5b1ab"
 }
