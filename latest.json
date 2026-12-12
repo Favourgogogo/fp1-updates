@@ -1,8 +1,9 @@
-{
-  "version": "1.0.0.10",
-  "build": "1010",
-  "notes": "Football Players Ⅰ 1.0.0.10：强制更新（不再有稍后再说），安装包在游戏内下载并直接调起安装器，不跳浏览器；图标改用原始 logo，不裁字、无黑边；资源包只需导入一次。",
-  "url": "https://github.com/Favourgogogo/fp1-updates/releases/download/v1.0.0.10/FootballPlayers-1.0.0.10.apk",
-  "size": 25787340,
-  "sha256": "c0ec02b45fc3c77415cd51f8fec64fb7cba00cd786f82a2e4bf66f69e6b5b1ab"
+          {
+  "version": "1.0.0.11",
+  "build": "1011",
+  "notes": "Football Players Ⅰ 1.0.0.11：修复 1.0.0.10 里没装资源包也能直接进游戏的漏洞；资源清单/更新清单增加 CDN 与内置兜底；资源包与补丁全部加大小与 SHA-256 校验；增量补丁支持链式多跳；整包改为流式下载与校验；已下好的安装包可直接安装不用重下。",
+  "url": "https://github.com/Favourgogogo/fp1-updates/releases/download/v1.0.0.11/FootballPlayers-1.0.0.11.apk",
+  "size": 25791142,
+  "sha256": "13535e69efae5bd0f0f287e04d8596cf1ad4fc7e05b03e79eb1afc6e63ac2927"
 }
+  
