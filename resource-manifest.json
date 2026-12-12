@@ -1,13 +1,22 @@
 {
-  "packVersion": "1.0.0.6",
+  "packVersion": "1.0.0.7",
   "mode": "external",
   "required": true,
   "baseUrl": "/assets",
-  "totalBytes": 652031431,
+  "totalBytes": 652172191,
   "fileCount": 33157,
   "packUrl": "https://github.com/Favourgogogo/fp1-updates/releases/download/v1.0.0.6/FootballPlayers-resource-1.0.0.6.zip",
   "packSize": 656792897,
   "packSha256": "352d3a4d33704d5b2c27598b8e04759c535aad1705ac568f20941d512bf056e6",
-  "notes": "Football Players Ⅰ 1.0.0.6 独立资源包：队徽、卡面、头像、背景音乐、登录动图与片头视频。",
-  "updatedAt": "2026-12-12T09:36:02.000Z"
+  "deltas": [
+    {
+      "from": "1.0.0.6",
+      "url": "https://github.com/Favourgogogo/fp1-updates/releases/download/v1.0.0.10/FootballPlayers-resource-patch-1.0.0.6-to-1.0.0.7.zip",
+      "size": 159596,
+      "sha256": "5b4dbdf7cabb819f676eb5d647d384eee0477846f1fcbbc00fab513e720e870a",
+      "notes": "1.0.0.6 到 1.0.0.7 的增量补丁，只含变化文件（本次为 512×512 游戏内 logo）。"
+    }
+  ],
+  "notes": "Football Players Ⅰ 资源包 1.0.0.7：整包沿用 1.0.0.6 全量（656MB），已装 1.0.0.6 的玩家只下载 156KB 增量补丁。",
+  "updatedAt": "2026-12-12T13:57:44.000Z"
 }
