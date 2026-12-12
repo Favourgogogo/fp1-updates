@@ -1,0 +1,13 @@
+{
+  "packVersion": "1.0.0.6",
+  "mode": "external",
+  "required": true,
+  "baseUrl": "/assets",
+  "totalBytes": 652031431,
+  "fileCount": 33157,
+  "packUrl": "https://github.com/Favourgogogo/fp1-updates/releases/download/v1.0.0.6/FootballPlayers-resource-1.0.0.6.zip",
+  "packSize": 656792897,
+  "packSha256": "352d3a4d33704d5b2c27598b8e04759c535aad1705ac568f20941d512bf056e6",
+  "notes": "Football Players Ⅰ 1.0.0.6 独立资源包：队徽、卡面、头像、背景音乐、登录动图与片头视频。",
+  "updatedAt": "2026-12-12T09:36:02.000Z"
+}
