@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0.8",
-  "build": "1008",
-  "notes": "Football Players Ⅰ 1.0.0.8：修复启动器与启动图仍显示红色 FP 盾牌的问题，全部换成蓝色足球 logo；资源更新支持增量补丁。",
-  "url": "https://github.com/Favourgogogo/fp1-updates/releases/download/v1.0.0.8/FootballPlayers-1.0.0.8.apk",
-  "size": 25945537,
-  "sha256": "8fa4745131f5556a0e12e3e75bbdbd5eda3bb8016e8ee674d6a1401a51e3360a"
+  "version": "1.0.0.9",
+  "build": "1009",
+  "notes": "Football Players Ⅰ 1.0.0.9：登录页检测到新版本后自动弹出更新框，不再需要点右上角角标；蓝色足球 logo 图标保持。",
+  "url": "https://github.com/Favourgogogo/fp1-updates/releases/download/v1.0.0.9/FootballPlayers-1.0.0.9.apk",
+  "size": 25945692,
+  "sha256": "3db641aeeb03c8ffb23c9b2616b43c431c9851eb440b7e9e53daa779732dad5b"
 }
