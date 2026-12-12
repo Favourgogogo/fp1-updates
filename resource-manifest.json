@@ -11,6 +11,7 @@
   "deltas": [
     {
       "from": "1.0.0.6",
+      "to": "1.0.0.7",
       "url": "https://github.com/Favourgogogo/fp1-updates/releases/download/v1.0.0.10/FootballPlayers-resource-patch-1.0.0.6-to-1.0.0.7.zip",
       "size": 159596,
       "sha256": "5b4dbdf7cabb819f676eb5d647d384eee0477846f1fcbbc00fab513e720e870a",
