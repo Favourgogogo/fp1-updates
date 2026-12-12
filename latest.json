@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0.7",
+    
+  "build": "1007",
+  "notes": "Football Players Ⅰ 1.0.0.7：接入 GitHub 远程更新；资源包支持整包下载与增量覆盖。",
+  "url": "https://github.com/Favourgogogo/fp1-updates/releases/download/v1.0.0.7/FootballPlayers-1.0.0.7.apk",
+  "size": 25535803,
+  "sha256": "3a799479bef9587b2a8d753e9fe6abddc6ae8adb80f046a5cbbcfa745d215500"
+}
