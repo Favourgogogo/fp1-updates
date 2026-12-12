@@ -1,9 +1,1 @@
-          {
-  "version": "1.0.0.11",
-  "build": "1011",
-  "notes": "Football Players Ⅰ 1.0.0.11：修复 1.0.0.10 里没装资源包也能直接进游戏的漏洞；资源清单/更新清单增加 CDN 与内置兜底；资源包与补丁全部加大小与 SHA-256 校验；增量补丁支持链式多跳；整包改为流式下载与校验；已下好的安装包可直接安装不用重下。",
-  "url": "https://github.com/Favourgogogo/fp1-updates/releases/download/v1.0.0.11/FootballPlayers-1.0.0.11.apk",
-  "size": 25791142,
-  "sha256": "13535e69efae5bd0f0f287e04d8596cf1ad4fc7e05b03e79eb1afc6e63ac2927"
-}
-  
+{"version":"1.0.0.12","build":"1012","notes":"Football Players 1.0.0.12: fix resource pack re-import on every launch; keep imported pack forever; local pack stays usable when remote version differs.","url":"https://github.com/Favourgogogo/fp1-updates/releases/download/v1.0.0.12/FootballPlayers-1.0.0.12.apk","size":25791645,"sha256":"49a6db1db5ae2f1afeb999e2f9fb1608de5b1e7942aa1a30850a5ede716a63cb"}
