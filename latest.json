@@ -1,9 +1,8 @@
 {
-  "version": "1.0.0.7",
-    
-  "build": "1007",
-  "notes": "Football Players Ⅰ 1.0.0.7：接入 GitHub 远程更新；资源包支持整包下载与增量覆盖。",
-  "url": "https://github.com/Favourgogogo/fp1-updates/releases/download/v1.0.0.7/FootballPlayers-1.0.0.7.apk",
-  "size": 25535803,
-  "sha256": "3a799479bef9587b2a8d753e9fe6abddc6ae8adb80f046a5cbbcfa745d215500"
+  "version": "1.0.0.8",
+  "build": "1008",
+  "notes": "Football Players Ⅰ 1.0.0.8：修复启动器与启动图仍显示红色 FP 盾牌的问题，全部换成蓝色足球 logo；资源更新支持增量补丁。",
+  "url": "https://github.com/Favourgogogo/fp1-updates/releases/download/v1.0.0.8/FootballPlayers-1.0.0.8.apk",
+  "size": 25945537,
+  "sha256": "8fa4745131f5556a0e12e3e75bbdbd5eda3bb8016e8ee674d6a1401a51e3360a"
 }
