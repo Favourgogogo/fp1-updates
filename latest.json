@@ -1,1 +1,8 @@
-{"version":"1.0.0.12","build":"1012","notes":"Football Players 1.0.0.12: fix resource pack re-import on every launch; keep imported pack forever; local pack stays usable when remote version differs.","url":"https://github.com/Favourgogogo/fp1-updates/releases/download/v1.0.0.12/FootballPlayers-1.0.0.12.apk","size":25791645,"sha256":"49a6db1db5ae2f1afeb999e2f9fb1608de5b1e7942aa1a30850a5ede716a63cb"}
+{
+  "version": "1.0.0.13",
+  "build": "1013",
+  "notes": "Football Players Ⅰ 1.0.0.13：更新系统全面加固。APK 与资源补丁都走三条线路（jsDelivr 镜像 → ghfast 加速 → gh-proxy 加速/直连），任何一条通就能更新，彻底解决手机端一点都下不下来的问题。资源清单不再放 626MB 整包直链，首次资源包走 QQ 闪传等外部渠道导入一次即永久记住，客户端只做版本检测与增量补丁。杯赛与洲际赛重做：两回合拆成两天、玩家两回合都亲自出战；抽签改为随机并尽量拆开同国球队；赛程自动避开联赛比赛日，决赛日期拉回 4 月中下旬且三项欧战决赛错开；次赛季准入名单按上季最终积分榜与杯赛冠军生成。",
+  "url": "https://github.com/Favourgogogo/fp1-updates/releases/download/v1.0.0.13/FootballPlayers-1.0.0.13.apk",
+  "size": 25793225,
+  "sha256": "b2998707049fc605b06226e22874d53893f4ebb43063383402f263ca867119f8"
+}
