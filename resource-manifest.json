@@ -1,1 +1,36 @@
-{"packVersion":"1.0.0.7","mode":"external","required":true,"baseUrl":"/assets","totalBytes":652172191,"fileCount":33157,"packUrl":"https://github.com/Favourgogogo/fp1-updates/releases/download/v1.0.0.6/FootballPlayers-resource-1.0.0.6.zip","packSize":656792897,"packSha256":"352d3a4d33704d5b2c27598b8e04759c535aad1705ac568f20941d512bf056e6","deltas":[{"from":"1.0.0.6","to":"1.0.0.7","url":"https://fastly.jsdelivr.net/gh/Favourgogogo/fp1-updates@main/fp1-patch-1.0.0.6-to-1.0.0.7.zip","size":159596,"sha256":"5b4dbdf7cabb819f676eb5d647d384eee0477846f1fcbbc00fab513e720e870a"},{"from":"1.0.0.6","to":"1.0.0.7","url":"https://raw.githubusercontent.com/Favourgogogo/fp1-updates/main/fp1-patch-1.0.0.6-to-1.0.0.7.zip","size":159596,"sha256":"5b4dbdf7cabb819f676eb5d647d384eee0477846f1fcbbc00fab513e720e870a"}],"updatedAt":"2026-12-12T16:05:00.000Z"}
+{
+  "packVersion": "1.0.0.7",
+  "mode": "external",
+  "required": true,
+  "baseUrl": "/assets",
+  "totalBytes": 652172191,
+  "fileCount": 33157,
+  "deltas": [
+    {
+      "from": "1.0.0.6",
+      "to": "1.0.0.7",
+      "url": "https://fastly.jsdelivr.net/gh/Favourgogogo/fp1-updates@main/fp1-patch-1.0.0.6-to-1.0.0.7.zip",
+      "size": 159596,
+      "sha256": "5b4dbdf7cabb819f676eb5d647d384eee0477846f1fcbbc00fab513e720e870a",
+      "notes": "1.0.0.6 到 1.0.0.7 的增量补丁，只含变化文件（本次为游戏内 logo）。走 jsDelivr 镜像，国内直连。"
+    },
+    {
+      "from": "1.0.0.6",
+      "to": "1.0.0.7",
+      "url": "https://raw.githubusercontent.com/Favourgogogo/fp1-updates/main/fp1-patch-1.0.0.6-to-1.0.0.7.zip",
+      "size": 159596,
+      "sha256": "5b4dbdf7cabb819f676eb5d647d384eee0477846f1fcbbc00fab513e720e870a",
+      "notes": "同版本备用通道，jsDelivr 不可达时由新版客户端自动尝试。"
+    },
+    {
+      "from": "1.0.0.6",
+      "to": "1.0.0.7",
+      "url": "https://ghfast.top/https://github.com/Favourgogogo/fp1-updates/raw/main/fp1-patch-1.0.0.6-to-1.0.0.7.zip",
+      "size": 159596,
+      "sha256": "5b4dbdf7cabb819f676eb5d647d384eee0477846f1fcbbc00fab513e720e870a",
+      "notes": "GitHub 加速镜像通道，国内线路抖动时的兜底。"
+    }
+  ],
+  "notes": "Football Players Ⅰ 资源包：本清单只做版本检测与增量补丁，不再提供整包直链。首次安装的完整资源包走 QQ 闪传等外部渠道，游戏内用「导入资源包」加载一次后永久记住。",
+  "updatedAt": "2026-12-13T09:00:00.000Z"
+}
