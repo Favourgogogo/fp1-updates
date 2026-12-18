@@ -3,6 +3,6 @@
   "build": "1014",
   "notes": "Football Players Ⅰ 1.0.0.14：修复资源增量更新入口和资源门禁，继续只下载增量补丁；安装包在游戏内下载并调起系统安装器。",
   "url": "https://github.com/Favourgogogo/fp1-updates/releases/download/v1.0.0.14/FootballPlayers-1.0.0.14.apk",
-  "size": 6545654,
-  "sha256": "e44c78d8f2a0f140d7e103efd384d6b8408766e6aa44b9755fb23f84c97558e3"
+  "size": 25793187,
+  "sha256": "5340c1ad41afcf75d4e25d9a244903d28caac68a6e05cadec8eab372278208ce"
 }
